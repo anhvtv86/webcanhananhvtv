@@ -1,0 +1,6 @@
+{
+  "name": "anhvtv - Zen Finance Training",
+  "description": "Landing page cá nhân giới thiệu dịch vụ đào tạo tài chính ngân hàng phong cách Zen của chuyên gia anhvtv",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
